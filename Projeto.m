@@ -3,7 +3,6 @@ clear all
 
 %% Projeto de Módulos Fotovoltaicos
 % Nome: Edilberto Elias Xavier Junior
-% Matricula: 120210134
 % Geração de Energia
 
 %% Simulação 01

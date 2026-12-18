@@ -5,7 +5,6 @@ Projeto acadêmico de simulação e análise de sistemas fotovoltaicos utilizand
 ## 📋 Informações do Projeto
 
 - **Autor**: Edilberto Elias Xavier Junior
-- **Matrícula**: 120210134
 - **Área**: Geração de Energia
 - **Tecnologia**: MATLAB/Simulink
 
@@ -127,7 +126,6 @@ Os gráficos gerados mostram:
 ## 📞 Contato
 
 **Autor**: Edilberto Elias Xavier Junior  
-**Matrícula**: 120210134
 
 ---
 
